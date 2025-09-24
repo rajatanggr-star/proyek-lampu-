@@ -1,0 +1,53 @@
+index.html<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lampu Disko</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="content">
+        <h1>Pesta di sini! ??</h1>
+        <p>Latar belakang ini bergerak seperti lampu disko.</p>
+    </div>
+</body>
+</html>
+
+style.cs
+body {
+    /* Mengatur latar belakang agar menutupi seluruh halaman */
+    background: linear-gradient(45deg, #FF00FF, #FF0000, #FFFF00, #00FF00, #00FFFF, #0000FF, #8A2BE2);
+    background-size: 400% 400%; /* Membuat gradasi besar agar bisa bergerak */
+    height: 100vh;
+    margin: 0;
+
+    /* Menambahkan animasi */
+    animation: lampuDisko 15s ease infinite; 
+}
+
+/* Mendefinisikan animasi */
+@keyframes lampuDisko {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Mengatur tata letak konten di tengah */
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    color: white;
+    text-shadow: 2px 2px 4px #000000;
+    font-family: sans-serif;
+    text-align: center;
+}
